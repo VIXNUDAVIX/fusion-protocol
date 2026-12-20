@@ -1828,6 +1828,6 @@ searchInput.addEventListener('input',function(){
 </script>
 </body>
 </html>
-<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{})}
+<script>
 function filterSupps(){const q=document.getElementById('suppSearch').value.toLowerCase();document.querySelectorAll('.supp-row').forEach(r=>{r.style.display=r.dataset.search.includes(q)?'':'none'})}
 </script>
